@@ -1,0 +1,40 @@
+.card {
+  height: 100%;
+  border: 1px solid #dce3dc;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.imageButton {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #e5eae5;
+  cursor: zoom-in;
+}
+
+.imageButton:focus-visible {
+  outline-offset: -4px;
+}
+
+.imageButton img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.credit {
+  padding: 10px 12px;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #5b6b61;
+  overflow-wrap: anywhere;
+}
+
+.credit a {
+  font-weight: 650;
+}

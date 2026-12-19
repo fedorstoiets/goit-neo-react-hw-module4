@@ -1,0 +1,9 @@
+.loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 26px 0;
+  color: #516b60;
+  font-size: 14px;
+}

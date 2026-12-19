@@ -1,0 +1,35 @@
+.error {
+  max-width: 570px;
+  margin: 40px auto;
+  padding: 24px;
+  border: 1px solid #e4c8c2;
+  border-radius: 12px;
+  background: #fff8f6;
+  color: #873c30;
+  text-align: center;
+}
+
+.error h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.error p {
+  margin: 0 0 16px;
+  line-height: 1.5;
+}
+
+.retry {
+  min-height: 42px;
+  padding: 8px 18px;
+  border: 1px solid #bb7e72;
+  border-radius: 8px;
+  background: #fff;
+  color: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.retry:hover {
+  background: #fce9e4;
+}
